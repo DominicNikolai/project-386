@@ -1,6 +1,6 @@
 window.addEventListener("load",function() {
   let nbDots, symm;
-  let canv, ctx;    // canvas and context
+  let canv, ctx;   
   let maxx, maxy;   // canvas dimensions
   let xc, yc, lRef, lWidth;
   let tbSin, tbCos;
